@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luviio — Creative Design Studio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white text-[#051A24]">
+
+    <img id="team-hover-img" class="team-hover-img" src="" alt="Team Member">
+
+    <!-- Terms Page Overlay -->
+    <div id="terms-overlay" class="page-overlay">
+        <div class="max-w-3xl mx-auto px-6 py-16 relative">
+            <button onclick="closeOverlay()" class="absolute top-6 right-6 w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 transition-colors cursor-pointer border-0 bg-transparent">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <h1 class="text-4xl font-serif-custom tracking-tight mb-8">Terms of Service</h1>
+            <div class="text-sm md:text-base text-slate-700 leading-relaxed space-y-6">
+                <p>Last updated: June 2025</p>
+                <h3 class="text-lg font-semibold text-slate-900">1. Agreement to Terms</h3>
+                <p>By accessing and using the services provided by Luviio Studio ("Luviio", "we", "us", or "our"), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.</p>
+                <h3 class="text-lg font-semibold text-slate-900">2. Services</h3>
+                <p>Luviio provides creative design, web development, business systems, and automation solutions. All services are subject to the specific scope, timeline, and terms outlined in individual project proposals and agreements.</p>
+                <h3 class="text-lg font-semibold text-slate-900">3. Client Responsibilities</h3>
+                <p>Clients agree to provide timely feedback, necessary assets, and access required for project completion. Delays in client responsiveness may impact project timelines and delivery dates.</p>
+                <h3 class="text-lg font-semibold text-slate-900">4. Payments</h3>
+                <p>Payment terms are as specified in individual project agreements. Unless otherwise stated, invoices are due within 14 days of issuance. We reserve the right to pause work on projects with overdue payments.</p>
+                <h3 class="text-lg font-semibold text-slate-900">5. Intellectual Property</h3>
+                <p>Upon full payment, clients receive ownership of final deliverables as specified in their project agreement. Luviio retains the right to showcase the work in our portfolio unless a specific NDA is in place.</p>
+                <h3 class="text-lg font-semibold text-slate-900">6. Limitation of Liability</h3>
+                <p>Luviio's liability is limited to the total amount paid for the specific service in question. We are not liable for any indirect, incidental, or consequential damages arising from the use of our services.</p>
+                <h3 class="text-lg font-semibold text-slate-900">7. Governing Law</h3>
+                <p>These terms are governed by the laws of Malaysia. Any disputes shall be resolved in the courts of Kedah, Malaysia.</p>
+                <p>For any questions regarding these terms, please contact us at hello@luviio.com.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Privacy Policy Page Overlay -->
+    <div id="policy-overlay" class="page-overlay">
+        <div class="max-w-3xl mx-auto px-6 py-16 relative">
+            <button onclick="closeOverlay()" class="absolute top-6 right-6 w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 transition-colors cursor-pointer border-0 bg-transparent">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <h1 class="text-4xl font-serif-custom tracking-tight mb-8">Privacy Policy</h1>
+            <div class="text-sm md:text-base text-slate-700 leading-relaxed space-y-6">
+                <p>Last updated: June 2025</p>
+                <h3 class="text-lg font-semibold text-slate-900">1. Information We Collect</h3>
+                <p>We collect information you provide directly to us, such as your name, email address, business name, and project details when you book a consultation or contact us. We also collect usage data through cookies and similar technologies.</p>
+                <h3 class="text-lg font-semibold text-slate-900">2. How We Use Your Information</h3>
+                <p>We use your information to provide and improve our services, communicate with you, schedule meetings, and send relevant updates. We do not sell your personal information to third parties.</p>
+                <h3 class="text-lg font-semibold text-slate-900">3. Information Sharing</h3>
+                <p>We may share your information with service providers who assist in our operations (such as scheduling and communication tools), but only to the extent necessary for them to perform their services on our behalf.</p>
+                <h3 class="text-lg font-semibold text-slate-900">4. Data Security</h3>
+                <p>We implement reasonable security measures to protect your personal information. However, no method of transmission over the Internet or electronic storage is completely secure.</p>
+                <h3 class="text-lg font-semibold text-slate-900">5. Your Rights</h3>
+                <p>You may request access to, correction of, or deletion of your personal data at any time by contacting us at hello@luviio.com. We will respond to such requests within a reasonable timeframe.</p>
+                <h3 class="text-lg font-semibold text-slate-900">6. Contact Us</h3>
+                <p>If you have questions about this Privacy Policy, please contact us at hello@luviio.com or through our website at luviio.com.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="max-w-[440px] mx-auto px-6 pt-12 md:pt-16 text-center flex flex-col items-center select-none" data-observe>
+        <h1 class="font-serif-custom font-semibold text-[32px] md:text-[40px] lg:text-[44px] text-[#051A24] tracking-tight mb-2 reveal-element" style="animation-delay: 0.1s;">
+            Luviio Studio
+        </h1>
+        <p class="font-mono text-xs md:text-sm text-[#051A24] mb-2 reveal-element" style="animation-delay: 0.2s;">
+            Founded by Danial Danish
+        </p>
+        <h2 class="text-[28px] md:text-[36px] lg:text-[40px] leading-[1.1] text-[#0D212C] tracking-tight reveal-element" style="animation-delay: 0.3s;">
+            Technology crafted for <span class="font-serif-custom italic">growing businesses.</span>
+        </h2>
+        
+        <div class="flex flex-col gap-4 text-sm md:text-base text-[#051A24] leading-relaxed text-left mt-5 md:mt-6 reveal-element" style="animation-delay: 0.4s;">
+            <p>I founded Luviio Studio to help ambitious businesses build a stronger digital foundation. Through modern websites, custom business systems, and intelligent automation, we create solutions that simplify operations, improve customer experiences, and support long-term growth.</p>
+            <p>Every engagement begins with understanding the business behind the project. Whether it's a corporate website, ERP platform, booking system, membership portal, or AI-powered workflow, every solution is designed with purpose and built to perform.</p>
+            <p>The studio remains deliberately focused, allowing every client to receive direct attention, faster execution, and dependable long-term support.</p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 md:gap-4 mt-5 md:mt-6 w-full sm:w-auto justify-center reveal-element" style="animation-delay: 0.5s;">
+            <button onclick="scrollToBooking()" class="bg-[#051A24] text-white rounded-full px-7 py-3 font-medium transition-transform duration-300 hover:scale-[1.02] shadow-btn-primary cursor-pointer text-sm md:text-base">
+                Start a chat
+            </button>
+            <button onclick="document.getElementById('projects-section').scrollIntoView({behavior: 'smooth'})" class="bg-white text-[#051A24] rounded-full px-7 py-3 font-medium transition-transform duration-300 hover:scale-[1.02] shadow-btn-secondary cursor-pointer text-sm md:text-base">
+                View projects
+            </button>
+        </div>
+    </section>
+
+    <!-- Marquee Section -->
+    <section class="w-full overflow-hidden mt-16 md:mt-20 mb-16 marquee-container relative">
+        <div class="marquee-track">
+            <img src="https://motionsites.ai/assets/hero-space-voyage-preview-eECLH3Yc.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-portfolio-cosmic-preview-BpvWJ3Nc.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-velorah-preview-CJNTtbpd.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-asme-preview-B_nGDnTP.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-transform-data-preview-Cx5OU29N.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-aethera-preview-DknSlcTa.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-orbit-web3-preview-BXt4OttD.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-nexora-preview-cx5HmUgo.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <!-- Duplicate for seamless loop -->
+            <img src="https://motionsites.ai/assets/hero-space-voyage-preview-eECLH3Yc.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-portfolio-cosmic-preview-BpvWJ3Nc.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-velorah-preview-CJNTtbpd.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-asme-preview-B_nGDnTP.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-transform-data-preview-Cx5OU29N.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-aethera-preview-DknSlcTa.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-orbit-web3-preview-BXt4OttD.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+            <img src="https://motionsites.ai/assets/hero-nexora-preview-cx5HmUgo.gif" class="h-[280px] md:h-[500px] object-cover mx-3 rounded-2xl shadow-lg" alt="Showcase Pack">
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="py-12 px-6 max-w-5xl mx-auto flex flex-col md:flex-row gap-12 md:gap-20 items-center" id="parallax-section" data-observe>
+        <div class="flex-1 flex flex-col items-start text-left">
+            <h2 class="text-[32px] md:text-[40px] lg:text-[44px] leading-[1.1] text-[#0D212C] tracking-tight mb-4 reveal-element" style="animation-delay: 0.1s;">
+                Founded by <span class="font-serif-custom italic">Danial Danish</span>
+            </h2>
+            <div class="flex items-center gap-6 mb-6 text-slate-900 font-medium reveal-element" style="animation-delay: 0.2s;">
+                <span class="text-[20px] tracking-tight">Apple</span>
+                <span class="text-[20px] tracking-tight">IDEO</span>
+                <span class="text-[20px] tracking-tight">Polygon</span>
+            </div>
+            <p class="text-sm md:text-base text-[#051A24]/80 leading-relaxed mb-4 reveal-element" style="animation-delay: 0.3s;">
+                Danial spent seven years at Apple crafting products used by over a billion people. With prior experience at IDEO and Polygon, he founded Luviio Studio to bring that same level of product thinking to innovators shaping what comes next.
+            </p>
+            <p class="text-sm md:text-base text-[#051A24]/80 leading-relaxed reveal-element" style="animation-delay: 0.4s;">
+                The studio is deliberately small. Danial guides the creative vision on every project, backed by a veteran design crew that moves fast without cutting corners.
+            </p>
+        </div>
+        <div class="flex-shrink-0 w-full max-w-xs rounded-2xl overflow-hidden shadow-lg h-[460px] relative reveal-element" style="animation-delay: 0.5s;">
+            <img id="parallax-img" src="https://images.luviio.com/danialdanish-luviio-founder.JPEG" alt="Danial Danish" class="w-full h-[140%] object-cover absolute left-0 top-[-20%] transition-transform duration-75 ease-out">
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-12 px-6 max-w-5xl mx-auto border-t border-slate-100" id="team-section" data-observe>
+        <div class="flex flex-col md:flex-row gap-12 md:gap-20">
+            <div class="flex-shrink-0 w-full md:w-1/4 reveal-element" style="animation-delay: 0.1s;">
+                <h2 class="text-[32px] md:text-[40px] font-serif-custom leading-[1.1] text-[#0D212C] tracking-tight">Team</h2>
+            </div>
+            <div class="flex-1 grid grid-cols-2 gap-x-12 gap-y-6 text-sm md:text-base reveal-element" style="animation-delay: 0.2s;">
+                <div class="flex flex-col gap-6">
+                    <div class="team-name-hover" data-img="https://images.luviio.com/danialdanish-luviio-founder.JPEG">Danial Danish</div>
+                    <div class="team-name-hover" data-img="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=400">Arvydas Gecas</div>
+                    <div class="team-name-hover" data-img="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=400">Dominik Martin</div>
+                    <div class="team-name-hover" data-img="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=400">Arma Behnia</div>
+                </div>
+                <div class="flex flex-col gap-6 text-[#051A24]/60">
+                    <div>Founder</div>
+                    <div>Senior Designer</div>
+                    <div>Senior Designer</div>
+                    <div>Operations</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing-section" class="w-full py-12 px-6 bg-white mt-12" data-observe>
+        <div class="max-w-7xl mx-auto flex flex-col md:items-end">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full md:max-w-4xl">
+                <div class="bg-[#051A24] rounded-[40px] pl-10 pr-10 md:pr-24 pt-10 pb-10 flex flex-col justify-between shadow-inner reveal-element" style="animation-delay: 0.1s;">
+                    <div>
+                        <h3 class="text-[22px] font-medium text-[#F6FCFF] mb-4">Monthly Partnership</h3>
+                        <p class="text-[#E0EBF0] text-sm md:text-base leading-relaxed mb-8">A dedicated creative design team. <br> You work directly with Danial.</p>
+                    </div>
+                    <div>
+                        <div class="mb-6">
+                            <span class="text-2xl font-semibold text-[#F6FCFF]">RM 300</span>
+                            <span class="block text-xs uppercase tracking-wider text-[#E0EBF0]/60 mt-1">Monthly</span>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-4 items-start sm:items-center">
+                            <button onclick="scrollToBooking()" class="bg-white text-[#051A24] rounded-full px-7 py-3 text-sm font-medium shadow-btn-secondary hover:bg-slate-50 cursor-pointer w-full sm:w-auto">Start a chat</button>
+                            <button onclick="scrollToBooking()" class="text-sm font-medium text-[#E0EBF0] hover:text-white bg-transparent border-0 cursor-pointer transition-colors">How it works</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white border border-slate-100 rounded-[40px] pl-10 pr-10 md:pr-24 pt-10 pb-10 flex flex-col justify-between shadow-[0_4px_16px_rgba(0,0,0,0.08)] reveal-element" style="animation-delay: 0.2s;">
+                    <div>
+                        <h3 class="text-[22px] font-medium text-[#0D212C] mb-4">Custom Project</h3>
+                        <p class="text-[#051A24]/70 text-sm md:text-base leading-relaxed mb-8">Fixed scope, fixed timeline. <br> Same team, same standards.</p>
+                    </div>
+                    <div>
+                        <div class="mb-6">
+                            <span class="text-2xl font-semibold text-[#0D212C]">RM 500</span>
+                            <span class="block text-xs uppercase tracking-wider text-[#051A24]/50 mt-1">Minimum</span>
+                        </div>
+                        <button onclick="scrollToBooking()" class="bg-white text-[#051A24] border-0 rounded-full px-7 py-3 text-sm font-medium shadow-btn-secondary hover:bg-slate-50 cursor-pointer w-full sm:w-auto">Start a chat</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="w-full py-20 bg-white overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-6 mb-12 flex flex-col md:flex-row md:justify-between md:items-end gap-6">
+            <h2 class="text-[32px] md:text-[40px] lg:text-[44px] leading-[1.1] text-[#0D212C] tracking-tight max-w-lg">What <span class="font-serif-custom italic">builders</span> say</h2>
+            <div class="flex items-center gap-6">
+                <div class="flex items-center gap-2">
+                    <div class="flex text-black" id="stars-container"></div>
+                    <span class="text-sm font-medium text-slate-950 tracking-tight">Clutch 5/5</span>
+                </div>
+                <div class="flex gap-2">
+                    <button onclick="prevSlide()" class="w-12 h-12 rounded-full border border-[#0D212C]/20 flex items-center justify-center text-[#0D212C] hover:bg-slate-50 transition-colors cursor-pointer"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+                    <button onclick="nextSlide()" class="w-12 h-12 rounded-full border border-[#0D212C]/20 flex items-center justify-center text-[#0D212C] hover:bg-slate-50 transition-colors cursor-pointer"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="w-full px-6 overflow-hidden" id="carousel-viewport">
+            <div class="flex gap-6 carousel-track" id="carousel-track"></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects-section" class="max-w-[1200px] mx-auto px-6 py-12 flex flex-col gap-16 md:gap-20 bg-white">
+        <article class="w-full flex flex-col gap-6" data-observe>
+            <div class="ml-20 md:ml-28 flex flex-col reveal-element" style="animation-delay: 0.1s;">
+                <h3 class="text-2xl md:text-3xl font-semibold text-[#051A24] font-serif-custom tracking-tight mb-1">evr</h3>
+                <p class="text-sm md:text-base text-[#051A24]/70 tracking-tight">From idea to millions raised for a web3 AI product</p>
+            </div>
+            <div class="w-full rounded-2xl overflow-hidden shadow-lg h-[320px] md:h-[600px] reveal-element" style="animation-delay: 0.2s;">
+                <img src="https://motionsites.ai/assets/hero-evr-ventures-preview-DZxeVFEX.gif" alt="evr project preview" class="w-full h-full object-cover">
+            </div>
+        </article>
+        <article class="w-full flex flex-col gap-6" data-observe>
+            <div class="ml-20 md:ml-28 flex flex-col reveal-element" style="animation-delay: 0.1s;">
+                <h3 class="text-2xl md:text-3xl font-semibold text-[#051A24] font-serif-custom tracking-tight mb-1">Automation Machines</h3>
+                <p class="text-sm md:text-base text-[#051A24]/70 tracking-tight">Streamlining industrial automation processes</p>
+            </div>
+            <div class="w-full rounded-2xl overflow-hidden shadow-lg h-[320px] md:h-[600px] reveal-element" style="animation-delay: 0.2s;">
+                <img src="https://motionsites.ai/assets/hero-automation-machines-preview-DlTveRIN.gif" alt="Automation Machines preview" class="w-full h-full object-cover">
+            </div>
+        </article>
+        <article class="w-full flex flex-col gap-6" data-observe>
+            <div class="ml-20 md:ml-28 flex flex-col reveal-element" style="animation-delay: 0.1s;">
+                <h3 class="text-2xl md:text-3xl font-semibold text-[#051A24] font-serif-custom tracking-tight mb-1">xPortfolio</h3>
+                <p class="text-sm md:text-base text-[#051A24]/70 tracking-tight">Modern portfolio management platform</p>
+            </div>
+            <div class="w-full rounded-2xl overflow-hidden shadow-lg h-[320px] md:h-[600px] reveal-element" style="animation-delay: 0.2s;">
+                <img src="https://motionsites.ai/assets/hero-xportfolio-preview-D4A8maiC.gif" alt="xPortfolio preview" class="w-full h-full object-cover">
+            </div>
+        </article>
+    </section>
+
+    <!-- Partner Section -->
+    <section class="w-full py-12 px-6 bg-white" id="partner-section" data-observe>
+        <div id="interactive-partner-container" class="max-w-7xl mx-auto py-48 rounded-[40px] bg-white border border-slate-100 shadow-sm relative overflow-hidden flex flex-col items-center justify-center text-center cursor-crosshair reveal-element" style="animation-delay: 0.1s;">
+            <div class="relative z-10 flex flex-col items-center select-none">
+                <h2 class="text-[48px] md:text-[64px] lg:text-[80px] font-serif-custom leading-none text-[#0D212C] mb-12 tracking-tight">Partner with us</h2>
+                <button onclick="scrollToBooking()" class="bg-[#051A24] text-white rounded-full pl-3 pr-7 py-2.5 font-medium flex items-center gap-3 shadow-btn-primary hover:scale-[1.01] transition-transform duration-200 cursor-pointer text-sm md:text-base relative z-50">
+                    <img src="https://images.luviio.com/danialdanish-luviio-founder.JPEG" alt="Danial avatar" class="w-10 h-10 rounded-full object-cover border border-white/10">
+                    <span>Start chat with Danial</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="native-booking-section" class="max-w-6xl mx-auto px-6 py-16 bg-white border border-slate-100 rounded-[32px] my-12 shadow-sm transition-all duration-500">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            
+            <div class="lg:col-span-4 border-b lg:border-b-0 lg:border-r border-slate-100 pb-6 lg:pb-0 lg:pr-8">
+                <div class="flex items-center gap-3 mb-4">
+                    <img src="https://images.luviio.com/danialdanish-luviio-founder.JPEG" alt="Danial Danish" class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                        <h4 class="font-medium text-sm text-slate-800">Danial Danish</h4>
+                        <p class="text-xs text-slate-400">Design Partner</p>
+                    </div>
+                </div>
+                <h3 class="text-2xl font-semibold tracking-tight text-[#0D212C] mb-2">Intro with Danial</h3>
+                <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                    Let's discuss how we can help you. Trusted by Google, Immutable, Infinex, Ogilvy and 40+ startups.
+                </p>
+                
+                <div class="flex flex-col gap-3 text-sm text-slate-600">
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="clock" class="w-4 h-4 text-slate-400"></i>
+                        <span>30m</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="video" class="w-4 h-4 text-slate-400"></i>
+                        <select id="meeting-type-select" class="meeting-select">
+                            <option value="Google Meet">Google Meet</option>
+                            <option value="Whatsapp">Whatsapp</option>
+                            <option value="Facetime Audio">Facetime Audio</option>
+                        </select>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="globe" class="w-4 h-4 text-slate-400"></i>
+                        <select id="timezone-select" class="tz-select">
+                            <option value="Asia/Kuala_Lumpur">Asia/Kuala Lumpur</option>
+                            <option value="Asia/Singapore">Asia/Singapore</option>
+                            <option value="Asia/Tokyo">Asia/Tokyo</option>
+                            <option value="Asia/Hong_Kong">Asia/Hong_Kong</option>
+                            <option value="Asia/Dubai">Asia/Dubai</option>
+                            <option value="Europe/London">Europe/London</option>
+                            <option value="Europe/Berlin">Europe/Berlin</option>
+                            <option value="America/New_York">America/New_York</option>
+                            <option value="America/Chicago">America/Chicago</option>
+                            <option value="America/Denver">America/Denver</option>
+                            <option value="America/Los_Angeles">America/Los_Angeles</option>
+                            <option value="Australia/Sydney">Australia/Sydney</option>
+                            <option value="Pacific/Auckland">Pacific/Auckland</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="booking-datetime-summary" class="hidden mt-6 pt-6 border-t border-slate-100">
+                    <div class="flex items-center gap-3 text-sm text-slate-700 font-medium bg-slate-50 p-3 rounded-xl">
+                        <i data-lucide="calendar" class="w-4 h-4 text-blue-600"></i>
+                        <div>
+                            <p id="summary-date"></p>
+                            <p id="summary-time" class="text-xs text-slate-500 font-normal"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-8">
+                <!-- Step 1: Date & Time -->
+                <div id="booking-step-slots" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span id="calendar-month-label" class="font-medium text-base text-slate-900"></span>
+                            <div class="flex gap-2">
+                                <button onclick="changeMonth(-1)" class="p-1 hover:bg-slate-50 rounded-md text-slate-400 cursor-pointer"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+                                <button onclick="changeMonth(1)" class="p-1 hover:bg-slate-50 rounded-md text-slate-400 cursor-pointer"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-7 gap-y-3 text-center text-xs font-medium text-slate-400 mb-2 uppercase tracking-wider">
+                            <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+                        </div>
+                        <div id="calendar-grid" class="grid grid-cols-7 gap-y-2 text-sm text-center font-medium"></div>
+                    </div>
+                    <div class="flex flex-col">
+                        <div class="flex items-center justify-between mb-4">
+                            <span id="target-day-label" class="font-medium text-slate-900"></span>
+                        </div>
+                        <div id="time-slots-container" class="flex flex-col gap-2 max-h-[280px] overflow-y-auto pr-1"></div>
+                        <p id="no-slots-msg" class="text-sm text-slate-400 text-center py-8 hidden">Select a date to view available times</p>
+                    </div>
+                </div>
+
+                <!-- Step 2: Form -->
+                <div id="booking-step-form" class="hidden flex flex-col gap-5">
+                    <div id="form-summary-bar" class="bg-slate-50 p-4 rounded-xl mb-2 flex items-center justify-between">
+                        <div class="flex items-center gap-3 text-sm text-slate-700">
+                            <i data-lucide="calendar" class="w-4 h-4 text-blue-600"></i>
+                            <span id="form-summary-text" class="font-medium"></span>
+                        </div>
+                        <button onclick="showStepSlots()" class="text-xs font-medium text-blue-600 hover:text-blue-800 cursor-pointer bg-transparent border-0">Change</button>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Your name *</label>
+                        <input id="booking-name" type="text" placeholder="John Doe" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-slate-900 transition-colors bg-white text-sm text-slate-800">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Email address *</label>
+                        <input id="booking-email" type="email" placeholder="john@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-slate-900 transition-colors bg-white text-sm text-slate-800">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Business name *</label>
+                        <input id="booking-business" type="text" placeholder="e.g. Anthropic" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-slate-900 transition-colors bg-white text-sm text-slate-800">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">What can we help with? *</label>
+                        <textarea id="booking-help" rows="3" placeholder="e.g. Agentic crypto platform" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-slate-900 transition-colors bg-white text-sm text-slate-800 resize-none"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-3">How did you hear about us? *</label>
+                        <div class="flex flex-col gap-2.5 text-sm text-slate-700 font-medium">
+                            <label class="flex items-center gap-3 cursor-pointer"><input type="radio" name="source" value="referral" class="w-4 h-4 accent-slate-900"> Referral</label>
+                            <label class="flex items-center gap-3 cursor-pointer"><input type="radio" name="source" value="twitter" class="w-4 h-4 accent-slate-900"> X / Twitter</label>
+                            <label class="flex items-center gap-3 cursor-pointer"><input type="radio" name="source" value="linkedin" class="w-4 h-4 accent-slate-900"> LinkedIn</label>
+                            <label class="flex items-center gap-3 cursor-pointer"><input type="radio" name="source" value="ai" class="w-4 h-4 accent-slate-900"> AI</label>
+                            <label class="flex items-center gap-3 cursor-pointer"><input type="radio" name="source" value="other" class="w-4 h-4 accent-slate-900"> Other</label>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-2">
+                        By proceeding, you agree to luviio.com's <a href="#/terms" onclick="event.preventDefault(); navigateTo('terms')" class="underline cursor-pointer text-slate-500 hover:text-slate-700">Terms</a> and <a href="#/policy" onclick="event.preventDefault(); navigateTo('policy')" class="underline cursor-pointer text-slate-500 hover:text-slate-700">Privacy Policy</a>.
+                    </p>
+                    <div class="flex items-center justify-end gap-4 mt-4 pt-4 border-t border-slate-100">
+                        <button onclick="showStepSlots()" class="px-5 py-2.5 text-sm font-medium text-slate-500 hover:text-slate-800 cursor-pointer bg-transparent border-0 transition-colors">Back</button>
+                        <button onclick="submitBooking()" class="px-6 py-2.5 text-sm font-medium bg-[#051A24] text-white rounded-xl shadow-md hover:bg-slate-800 transition-colors cursor-pointer">Confirm Booking</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Success -->
+                <div id="booking-step-success" class="hidden flex flex-col items-center justify-center py-16 text-center">
+                    <div class="w-20 h-20 rounded-full bg-emerald-50 flex items-center justify-center mb-6">
+                        <svg class="w-10 h-10 text-emerald-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12" class="check-animated"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold tracking-tight text-[#0D212C] mb-2">Booking Confirmed!</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed max-w-sm mb-6" id="success-details"></p>
+                    <button onclick="resetBooking()" class="px-6 py-2.5 text-sm font-medium bg-slate-100 text-slate-700 rounded-xl hover:bg-slate-200 transition-colors cursor-pointer border-0">Book another slot</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="w-full px-6 pt-24 pb-8 bg-white border-t border-slate-100" id="site-footer">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-24">
+                <button onclick="scrollToBooking()" class="bg-[#051A24] text-white rounded-full px-7 py-3 font-medium shadow-btn-primary hover:scale-[1.02] transition-transform duration-300 text-sm cursor-pointer">Book a call</button>
+                <div class="flex gap-16 md:gap-24">
+                    <div class="flex flex-col gap-3">
+                        <button onclick="scrollToBooking()" class="text-base text-left bg-transparent border-0 cursor-pointer text-[#051A24] hover:opacity-70 transition-opacity">Services</button>
+                        <a href="#projects-section" class="text-base text-[#051A24] hover:opacity-70 transition-opacity">Work</a>
+                        <button onclick="document.getElementById('parallax-section').scrollIntoView({behavior: 'smooth'})" class="text-base text-left bg-transparent border-0 cursor-pointer text-[#051A24] hover:opacity-70 transition-opacity">About</button>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <a href="#/terms" onclick="event.preventDefault(); navigateTo('terms')" class="text-base text-[#051A24] hover:opacity-70 transition-opacity no-underline">Terms</a>
+                        <a href="#/policy" onclick="event.preventDefault(); navigateTo('policy')" class="text-base text-[#051A24] hover:opacity-70 transition-opacity no-underline">Privacy Policy</a>
+                        <a href="https://x.com" target="_blank" class="text-base text-[#051A24] hover:opacity-70 transition-opacity flex items-center gap-1 no-underline">x.com <i data-lucide="arrow-up-right" class="w-4 h-4 opacity-60"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="text-base text-[#051A24] hover:opacity-70 transition-opacity flex items-center gap-1 no-underline">LinkedIn <i data-lucide="arrow-up-right" class="w-4 h-4 opacity-60"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center mb-24 select-none">
+                <img src="https://images.luviio.com/LUVIOO-03.png" alt="Luviio" class="w-full max-w-4xl h-auto object-contain">
+            </div>
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center text-sm text-[#051A24] tracking-tight opacity-70 gap-4">
+                <div>© Luviio Studio</div>
+                <div>Kedah, Malaysia</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Nav -->
+    <div id="bottom-nav" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-white/95 backdrop-blur-md rounded-full pl-3 pr-2.5 py-2.5 flex items-center justify-between gap-4 shadow-[0px_0px_0px_0.5px_rgba(0,0,0,0.05),0px_10px_30px_rgba(0,0,0,0.08)] border border-slate-100/80 whitespace-nowrap">
+        <a href="#" onclick="event.preventDefault(); window.scrollTo({top:0,behavior:'smooth'})" class="flex items-center gap-2 no-underline">
+            <img src="https://images.luviio.com/luviio-crop-img.png" alt="Luviio" class="w-8 h-8 rounded-full object-cover">
+        </a>
+        <div class="flex items-center gap-5 font-medium text-[15px] text-slate-800">
+            <a href="#projects-section" class="hover:text-black transition-colors no-underline">Work</a>
+            <a href="#pricing-section" class="hover:text-black transition-colors no-underline">Pricing</a>
+        </div>
+        <button onclick="scrollToBooking()" class="bg-[#2563EB] text-white rounded-full px-5 py-2 text-sm font-medium shadow-blue-btn hover:bg-blue-700 cursor-pointer transition-all">Book a call</button>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
